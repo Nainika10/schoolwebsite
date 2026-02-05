@@ -1,0 +1,9 @@
+
+{
+  "name": "INDUS School",
+  "description": "Premium educational institution offering excellence from Play School to 10th Class. Dynamic learning, modern facilities, and AI-driven support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
